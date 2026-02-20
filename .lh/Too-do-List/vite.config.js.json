@@ -1,0 +1,42 @@
+{
+    "sourceFile": "Too-do-List/vite.config.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 6,
+            "patches": [
+                {
+                    "date": 1770315470332,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1770315482442,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,6 +2,6 @@\n import react from '@vitejs/plugin-react'\n \n // https://vite.dev/config/\n export default defineConfig({\n-  plugins: [react(),],\n+  plugins: [react(),\"tailwindcss\";],\n })\n"
+                },
+                {
+                    "date": 1770315620289,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,6 +2,6 @@\n import react from '@vitejs/plugin-react'\n \n // https://vite.dev/config/\n export default defineConfig({\n-  plugins: [react(),\"tailwindcss\";],\n+  plugins: [react(),\"tailwindcss\"],\n })\n"
+                },
+                {
+                    "date": 1770315983372,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,7 @@\n+import { defineConfig } from 'vite'\n+import react from '@vitejs/plugin-react'\n+\n+// https://vite.dev/config/\n+export default defineConfig({\n+  plugins: [react(),],\n+})\n"
+                },
+                {
+                    "date": 1770316006043,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,14 +1,7 @@\n import { defineConfig } from 'vite'\n import react from '@vitejs/plugin-react'\n-\n+import tailwindcss from '@tailwindcss/vite'\n // https://vite.dev/config/\n export default defineConfig({\n-  plugins: [react(),],\n+  plugins: [react()],\n })\n-import { defineConfig } from 'vite'\n-import react from '@vitejs/plugin-react'\n-\n-// https://vite.dev/config/\n-export default defineConfig({\n-  plugins: [react(),\"tailwindcss\"],\n-})\n"
+                },
+                {
+                    "date": 1770316046137,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,6 +2,6 @@\n import react from '@vitejs/plugin-react'\n import tailwindcss from '@tailwindcss/vite'\n // https://vite.dev/config/\n export default defineConfig({\n-  plugins: [react()],\n+  plugins: [react(),  tailwindcss(),],\n })\n"
+                },
+                {
+                    "date": 1770316051534,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,6 +2,6 @@\n import react from '@vitejs/plugin-react'\n import tailwindcss from '@tailwindcss/vite'\n // https://vite.dev/config/\n export default defineConfig({\n-  plugins: [react(),  tailwindcss(),],\n+  plugins: [react(), tailwindcss(),],\n })\n"
+                }
+            ],
+            "date": 1770315470332,
+            "name": "Commit-0",
+            "content": "import { defineConfig } from 'vite'\nimport react from '@vitejs/plugin-react'\n\n// https://vite.dev/config/\nexport default defineConfig({\n  plugins: [react(),],\n})\n"
+        }
+    ]
+}

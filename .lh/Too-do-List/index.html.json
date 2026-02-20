@@ -1,0 +1,46 @@
+{
+    "sourceFile": "Too-do-List/index.html",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1770315677259,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1770315684810,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,14 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+      <link href=\"./.css\" rel=\"stylesheet\">\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316126234,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,15 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+    \n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316133529,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,16 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    \n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+\n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316147586,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,16 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <link rel=\"stylesheet\" href=\"./\">\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+\n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316160112,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,16 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <link rel=\"stylesheet\" href=\"./src/\">\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+\n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316168696,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,16 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <link rel=\"stylesheet\" href=\"./src/index.css\">\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+\n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                },
+                {
+                    "date": 1770316177916,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,16 @@\n+<!doctype html>\n+<html lang=\"en\">\n+  <head>\n+    <meta charset=\"UTF-8\" />\n+    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n+    <link rel=\"stylesheet\" href=\"./src/index.css\"/>\n+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n+\n+\n+    <title>too-do-list</title>\n+  </head>\n+  <body>\n+    <div id=\"root\"></div>\n+    <script type=\"module\" src=\"/src/main.jsx\"></script>\n+  </body>\n+</html>\n"
+                }
+            ],
+            "date": 1770315677259,
+            "name": "Commit-0",
+            "content": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/vite.svg\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n      <link href=\"./output.css\" rel=\"stylesheet\">\n    <title>too-do-list</title>\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script type=\"module\" src=\"/src/main.jsx\"></script>\n  </body>\n</html>\n"
+        }
+    ]
+}
